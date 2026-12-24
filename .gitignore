@@ -1,0 +1,8 @@
+node_modules/
+dist/
+jogos/
+*.gb
+*.gbc
+previsao.txt
+PNG/
+_to_delete/

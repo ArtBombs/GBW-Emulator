@@ -1,0 +1,163 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1447" height="1421" viewBox="0 0 1447 1421" xmlns:c2pa="http://c2pa.org/manifest">
+<g id="fundo-da-prancheta"><rect width="1447" height="1421" fill="#46464a"/></g>
+<g id="tela-1-primeiro-uso">
+  <text id="titulo-1-primeiro-uso" transform="translate(67 44)" font-size="18" fill="#ffffff" font-family="Arial-BoldMT, Arial" font-weight="700">Primeiro uso</text>
+  <g id="pagina">
+    <rect x="67" y="70" width="393" height="850" fill="#f1f5ee"/>
+    <text transform="translate(83 114.53)" font-size="26" fill="#17251c" font-family="Arial-BoldMT, Arial" font-weight="700">QuatroTons</text>
+    <text transform="translate(83 141.26)" font-size="15" fill="#5d6f62" font-family="ArialMT, Arial">Seus jogos rodando no relógio.</text>
+    <g id="cartao-adicionar-jogo">
+      <rect x="83.5" y="163.94" width="360" height="119.94" rx="14" fill="#ffffff" stroke="#d5dfd2"/>
+      <g id="botao-escolher-arquivo">
+        <rect x="100" y="180.44" width="327" height="54.64" rx="12" fill="#2f6b43"/>
+        <text transform="translate(263.5 212.82)" font-size="17" fill="#ffffff" font-family="Arial-BoldMT, Arial" font-weight="700" text-anchor="middle">Escolher arquivo .gb</text>
+      </g>
+      <text transform="translate(100 261.75)" font-size="14" fill="#5d6f62" font-family="ArialMT, Arial">Um arquivo por vez, até 1 MB.</text>
+    </g>
+    <g id="cartao-medicoes">
+      <rect x="83.5" y="298.88" width="360" height="98.23" rx="14" fill="#ffffff" stroke="#d5dfd2"/>
+      <text transform="translate(100 332.76)" font-size="17" fill="#17251c" font-family="Arial-BoldMT, Arial" font-weight="700">Medições</text>
+      <text transform="translate(100 354.69)" font-size="14" fill="#5d6f62" font-family="ArialMT, Arial"><tspan x="0" y="0">Jogue por alguns segundos no relógio e volte ao</tspan><tspan x="0" y="20.3">menu dele. O desempenho aparece aqui.</tspan></text>
+    </g>
+    <g id="cartao-enviar-do-computador">
+      <rect x="83.5" y="412.11" width="360" height="193.83" rx="14" fill="#ffffff" stroke="#d5dfd2"/>
+      <text transform="translate(100 445.99)" font-size="17" fill="#17251c" font-family="Arial-BoldMT, Arial" font-weight="700">Enviar do computador</text>
+      <text transform="translate(100 471.92)" font-size="14" fill="#5d6f62" font-family="ArialMT, Arial"><tspan x="0" y="0">Para mandar vários de uma vez: na pasta do</tspan><tspan x="0" y="20.3">emulador, rode o comando enviar-jogos e digite aqui</tspan><tspan x="0" y="40.59">o endereço que ele mostra. O celular precisa estar</tspan><tspan x="0" y="60.89">no mesmo Wi-Fi.</tspan></text>
+      <g id="campo-endereco">
+        <text transform="translate(100 565.11)" font-size="14" fill="#000000" font-family="ArialMT, Arial">Endereço do computador</text>
+        <text transform="translate(100 580.2)" font-size="13" fill="#777777" font-family="ArialMT, Arial">192.168.0.10:8777</text>
+      </g>
+    </g>
+    <text transform="translate(83 633.2)" font-size="13" fill="#5d6f62" font-family="ArialMT, Arial"><tspan x="0" y="0">Use só jogos que você tem o direito de usar. Eles ficam no</tspan><tspan x="0" y="18.84">seu celular e no seu relógio.</tspan></text>
+    <text transform="translate(263.5 681.99)" font-size="12" fill="#5d6f62" font-family="ArialMT, Arial" text-anchor="middle">Versão 0.4.4</text>
+  </g>
+</g>
+<g id="tela-2-com-jogos">
+  <text id="titulo-2-com-jogos" transform="translate(527 44)" font-size="18" fill="#ffffff" font-family="Arial-BoldMT, Arial" font-weight="700">Com jogos e medições</text>
+  <g id="pagina-2">
+    <rect x="527" y="70" width="393" height="1310.91" fill="#f1f5ee"/>
+    <text transform="translate(543 114.53)" font-size="26" fill="#17251c" font-family="Arial-BoldMT, Arial" font-weight="700">QuatroTons</text>
+    <text transform="translate(543 141.26)" font-size="15" fill="#5d6f62" font-family="ArialMT, Arial">Seus jogos rodando no relógio.</text>
+    <g id="cartao-adicionar-jogo-2">
+      <rect x="543.5" y="163.94" width="360" height="140.23" rx="14" fill="#ffffff" stroke="#d5dfd2"/>
+      <g id="botao-escolher-arquivo-2">
+        <rect x="560" y="180.44" width="327" height="54.64" rx="12" fill="#2f6b43"/>
+        <text transform="translate(723.5 212.82)" font-size="17" fill="#ffffff" font-family="Arial-BoldMT, Arial" font-weight="700" text-anchor="middle">Escolher arquivo .gb</text>
+      </g>
+      <text transform="translate(560 261.75)" font-size="14" fill="#17251c" font-family="ArialMT, Arial"><tspan x="0" y="0">Libbet está pronto. Abra o QuatroTons no relógio</tspan><tspan x="0" y="20.3">para receber.</tspan></text>
+    </g>
+    <g id="cartao-seus-jogos">
+      <rect x="543.5" y="319.17" width="360" height="380.52" rx="14" fill="#ffffff" stroke="#d5dfd2"/>
+      <text transform="translate(560 353.06)" font-size="17" fill="#17251c" font-family="Arial-BoldMT, Arial" font-weight="700">Seus jogos</text>
+      <g id="jogo-adjustris">
+        <line x1="560" y1="360.81" x2="887" y2="360.81" stroke="#d5dfd2"/>
+        <text transform="translate(560 390.79)" font-size="16" fill="#17251c" font-family="Arial-BoldMT, Arial" font-weight="700">Adjustris</text>
+        <text transform="translate(560 411.17)" font-size="14" fill="#2f6b43" font-family="ArialMT, Arial"><tspan x="0" y="0">Medido no relógio: 98%, velocidade</tspan><tspan x="0" y="20.3">normal</tspan></text>
+        <text transform="translate(560 449.86)" font-size="13" fill="#5d6f62" font-family="ArialMT, Arial">No relógio · 32 KB</text>
+        <text transform="translate(830.2 419.14)" font-size="14" fill="#5d6f62" font-family="ArialMT, Arial">Remover</text>
+      </g>
+      <g id="jogo-dunas">
+        <line x1="560" y1="468.44" x2="887" y2="468.44" stroke="#d5dfd2"/>
+        <text transform="translate(560 498.42)" font-size="16" fill="#17251c" font-family="Arial-BoldMT, Arial" font-weight="700">Dunas</text>
+        <text transform="translate(560 518.8)" font-size="14" fill="#8a5a00" font-family="ArialMT, Arial"><tspan x="0" y="0">Medido no relógio: 61%, câmera lenta,</tspan><tspan x="0" y="20.3">dá para jogar</tspan></text>
+        <text transform="translate(560 557.48)" font-size="13" fill="#5d6f62" font-family="ArialMT, Arial">No relógio · 32 KB</text>
+        <text transform="translate(830.2 526.76)" font-size="14" fill="#5d6f62" font-family="ArialMT, Arial">Remover</text>
+      </g>
+      <g id="jogo-libbet">
+        <line x1="560" y1="576.06" x2="887" y2="576.06" stroke="#d5dfd2"/>
+        <text transform="translate(560 606.04)" font-size="16" fill="#17251c" font-family="Arial-BoldMT, Arial" font-weight="700">Libbet</text>
+        <text transform="translate(560 626.42)" font-size="14" fill="#8a5a00" font-family="ArialMT, Arial"><tspan x="0" y="0">Previsão: 53%, câmera lenta, dá para</tspan><tspan x="0" y="20.3">jogar</tspan></text>
+        <text transform="translate(560 665.11)" font-size="13" fill="#5d6f62" font-family="ArialMT, Arial">Na fila, abra no relógio · 32 KB</text>
+        <text transform="translate(830.2 634.39)" font-size="14" fill="#5d6f62" font-family="ArialMT, Arial">Remover</text>
+      </g>
+    </g>
+    <g id="cartao-medicoes-2">
+      <rect x="543.5" y="714.69" width="360" height="307.52" rx="14" fill="#ffffff" stroke="#d5dfd2"/>
+      <text transform="translate(560 748.57)" font-size="17" fill="#17251c" font-family="Arial-BoldMT, Arial" font-weight="700">Medições</text>
+      <g id="medicao-adjustris">
+        <line x1="560" y1="764.33" x2="887" y2="764.33" stroke="#d5dfd2"/>
+        <text transform="translate(560 790.4)" font-size="15" fill="#17251c" font-family="Arial-BoldMT, Arial" font-weight="700">Adjustris: 98%, velocidade normal</text>
+        <text transform="translate(560 809.34)" font-size="13" fill="#5d6f62" font-family="ArialMT, Arial"><tspan x="0" y="0">22/12 às 09:40, jogando por 60 s, Amazfit Balance,</tspan><tspan x="0" y="18.84">versão 0.4.4</tspan></text>
+      </g>
+      <g id="medicao-dunas">
+        <line x1="560" y1="852.77" x2="887" y2="852.77" stroke="#d5dfd2"/>
+        <text transform="translate(560 878.84)" font-size="15" fill="#17251c" font-family="Arial-BoldMT, Arial" font-weight="700">Dunas: 61%, câmera lenta, dá para jogar</text>
+        <text transform="translate(560 897.78)" font-size="13" fill="#5d6f62" font-family="ArialMT, Arial"><tspan x="0" y="0">22/12 às 09:45, jogando por 48 s, Amazfit Balance,</tspan><tspan x="0" y="18.84">versão 0.4.4</tspan></text>
+      </g>
+      <g id="campo-texto-completo">
+        <text transform="translate(560 951.37)" font-size="14" fill="#000000" font-family="ArialMT, Arial">Texto completo, para copiar</text>
+        <text transform="translate(560 966.47)" font-size="13" fill="#777777" font-family="ArialMT, Arial"><tspan x="0" y="0">Adjustris: 98%, velocidade normal</tspan><tspan x="0" y="15">22/12 às 09:40, jogando por 60 s, Amazfit Balance,</tspan><tspan x="0" y="30">versão 0.4.4</tspan></text>
+      </g>
+    </g>
+    <g id="cartao-enviar-do-computador-2">
+      <rect x="543.5" y="1037.2" width="360" height="222.12" rx="14" fill="#ffffff" stroke="#d5dfd2"/>
+      <text transform="translate(560 1071.09)" font-size="17" fill="#17251c" font-family="Arial-BoldMT, Arial" font-weight="700">Enviar do computador</text>
+      <text transform="translate(560 1097.01)" font-size="14" fill="#5d6f62" font-family="ArialMT, Arial"><tspan x="0" y="0">Para mandar vários de uma vez: na pasta do</tspan><tspan x="0" y="20.3">emulador, rode o comando enviar-jogos e digite aqui</tspan><tspan x="0" y="40.59">o endereço que ele mostra. O celular precisa estar</tspan><tspan x="0" y="60.89">no mesmo Wi-Fi.</tspan></text>
+      <g id="campo-endereco-2">
+        <text transform="translate(560 1190.2)" font-size="14" fill="#000000" font-family="ArialMT, Arial">Endereço do computador</text>
+        <text transform="translate(560 1205.3)" font-size="13" fill="#777777" font-family="ArialMT, Arial">192.168.0.12:8777</text>
+      </g>
+      <text transform="translate(560 1237.2)" font-size="14" fill="#2f6b43" font-family="ArialMT, Arial">Conectado. 2 na fila do computador.</text>
+    </g>
+    <text transform="translate(543 1286.59)" font-size="13" fill="#5d6f62" font-family="ArialMT, Arial"><tspan x="0" y="0">Use só jogos que você tem o direito de usar. Eles ficam no</tspan><tspan x="0" y="18.84">seu celular e no seu relógio.</tspan></text>
+    <text transform="translate(723.5 1335.38)" font-size="12" fill="#5d6f62" font-family="ArialMT, Arial" text-anchor="middle">Versão 0.4.4</text>
+  </g>
+</g>
+<g id="tela-3-espera-e-erros">
+  <text id="titulo-3-espera-e-erros" transform="translate(987 44)" font-size="18" fill="#ffffff" font-family="Arial-BoldMT, Arial" font-weight="700">Espera e erros</text>
+  <g id="pagina-3">
+    <rect x="987" y="70" width="393" height="1018.98" fill="#f1f5ee"/>
+    <text transform="translate(1003 114.53)" font-size="26" fill="#17251c" font-family="Arial-BoldMT, Arial" font-weight="700">QuatroTons</text>
+    <text transform="translate(1003 141.26)" font-size="15" fill="#5d6f62" font-family="ArialMT, Arial">Seus jogos rodando no relógio.</text>
+    <g id="cartao-adicionar-jogo-3">
+      <rect x="1003.5" y="163.94" width="360" height="140.23" rx="14" fill="#ffffff" stroke="#d5dfd2"/>
+      <g id="botao-aguarde">
+        <rect x="1020" y="180.44" width="327" height="54.64" rx="12" fill="#8fa596"/>
+        <text transform="translate(1183.5 212.82)" font-size="17" fill="#ffffff" font-family="Arial-BoldMT, Arial" font-weight="700" text-anchor="middle">Aguarde…</text>
+      </g>
+      <text transform="translate(1020 261.75)" font-size="14" fill="#a3342a" font-family="ArialMT, Arial"><tspan x="0" y="0">Arquivo.zip: É um arquivo ZIP. Extraia o .gb de</tspan><tspan x="0" y="20.3">dentro dele antes.</tspan></text>
+    </g>
+    <g id="cartao-seus-jogos-2">
+      <rect x="1003.5" y="319.17" width="360" height="297.88" rx="14" fill="#ffffff" stroke="#d5dfd2"/>
+      <text transform="translate(1020 353.06)" font-size="17" fill="#17251c" font-family="Arial-BoldMT, Arial" font-weight="700">Seus jogos</text>
+      <g id="jogo-jogo-muito-lento">
+        <line x1="1020" y1="360.81" x2="1347" y2="360.81" stroke="#d5dfd2"/>
+        <text transform="translate(1020 390.79)" font-size="16" fill="#17251c" font-family="Arial-BoldMT, Arial" font-weight="700">Jogo muito lento</text>
+        <text transform="translate(1020 411.17)" font-size="14" fill="#a3342a" font-family="ArialMT, Arial">Medido no relógio: 12%, lento demais</text>
+        <text transform="translate(1020 429.56)" font-size="13" fill="#5d6f62" font-family="ArialMT, Arial">No relógio · 512 KB</text>
+        <text transform="translate(1285.53 409)" font-size="14" fill="#a3342a" font-family="ArialMT, Arial">Confirmar</text>
+      </g>
+      <g id="jogo-jogo-que-falhou">
+        <line x1="1020" y1="448.14" x2="1347" y2="448.14" stroke="#d5dfd2"/>
+        <text transform="translate(1020 478.12)" font-size="16" fill="#17251c" font-family="Arial-BoldMT, Arial" font-weight="700">Jogo que falhou</text>
+        <text transform="translate(1020 496.59)" font-size="13" fill="#5d6f62" font-family="ArialMT, Arial"><tspan x="0" y="0">Falhou, vai tentar de novo: sem resposta do</tspan><tspan x="0" y="18.84">relógio · 64 KB</tspan></text>
+        <text transform="translate(1290.2 495.59)" font-size="14" fill="#5d6f62" font-family="ArialMT, Arial">Remover</text>
+      </g>
+      <g id="jogo-jogo-perdido">
+        <line x1="1020" y1="534.02" x2="1347" y2="534.02" stroke="#d5dfd2"/>
+        <text transform="translate(1020 564)" font-size="16" fill="#17251c" font-family="Arial-BoldMT, Arial" font-weight="700">Jogo perdido</text>
+        <text transform="translate(1020 582.47)" font-size="13" fill="#5d6f62" font-family="ArialMT, Arial">Saiu do relógio. Adicione de novo. · 32 KB</text>
+        <text transform="translate(1290.2 572.05)" font-size="14" fill="#5d6f62" font-family="ArialMT, Arial">Remover</text>
+      </g>
+    </g>
+    <g id="cartao-medicoes-3">
+      <rect x="1003.5" y="632.05" width="360" height="98.23" rx="14" fill="#ffffff" stroke="#d5dfd2"/>
+      <text transform="translate(1020 665.93)" font-size="17" fill="#17251c" font-family="Arial-BoldMT, Arial" font-weight="700">Medições</text>
+      <text transform="translate(1020 687.86)" font-size="14" fill="#5d6f62" font-family="ArialMT, Arial"><tspan x="0" y="0">Jogue por alguns segundos no relógio e volte ao</tspan><tspan x="0" y="20.3">menu dele. O desempenho aparece aqui.</tspan></text>
+    </g>
+    <g id="cartao-enviar-do-computador-3">
+      <rect x="1003.5" y="745.28" width="360" height="222.12" rx="14" fill="#ffffff" stroke="#d5dfd2"/>
+      <text transform="translate(1020 779.17)" font-size="17" fill="#17251c" font-family="Arial-BoldMT, Arial" font-weight="700">Enviar do computador</text>
+      <text transform="translate(1020 805.09)" font-size="14" fill="#5d6f62" font-family="ArialMT, Arial"><tspan x="0" y="0">Para mandar vários de uma vez: na pasta do</tspan><tspan x="0" y="20.3">emulador, rode o comando enviar-jogos e digite aqui</tspan><tspan x="0" y="40.59">o endereço que ele mostra. O celular precisa estar</tspan><tspan x="0" y="60.89">no mesmo Wi-Fi.</tspan></text>
+      <g id="campo-endereco-3">
+        <text transform="translate(1020 898.28)" font-size="14" fill="#000000" font-family="ArialMT, Arial">Endereço do computador</text>
+        <text transform="translate(1020 913.37)" font-size="13" fill="#777777" font-family="ArialMT, Arial">192.168.0.12:8777</text>
+      </g>
+      <text transform="translate(1020 945.28)" font-size="14" fill="#a3342a" font-family="ArialMT, Arial">Não achei o computador nesse endereço.</text>
+    </g>
+    <text transform="translate(1003 994.67)" font-size="13" fill="#5d6f62" font-family="ArialMT, Arial"><tspan x="0" y="0">Use só jogos que você tem o direito de usar. Eles ficam no</tspan><tspan x="0" y="18.84">seu celular e no seu relógio.</tspan></text>
+    <text transform="translate(1183.5 1043.45)" font-size="12" fill="#5d6f62" font-family="ArialMT, Arial" text-anchor="middle">Versão 0.4.4</text>
+  </g>
+</g>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTo0NGM0ZjM4OC0yMzZhLTRhODctYWQ5OS03ZmFhY2RjZGY2NmYAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaJb+IIc+hK4KLjIS94VQ6PIAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDpjZDhjNTVhNS01MTNiLTQ4OWYtYWUyYS0zYjYxZTA4M2QwYmVscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNo9aAvBW5rEzZQGJdMIbVPxwAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggPnofsgxuVSOd5tqvLZeuaAqT3DfvYYfhmNXuSPepbxCkZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaOYA2c2VFqPguRXQrTC8ruwAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIC7iHytY2Yx1MIKwhhF31zr1etxL8gx8r2oVtkD5SiiXZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GT9JZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOjQ0YzRmMzg4LTIzNmEtNGE4Ny1hZDk5LTdmYWFjZGNkZjY2Zi9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOjQxODQzODYwLWQ4MWYtNDhlMS04ZjY4LTVhOGQ0ZGM2ZDU2OXJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCA+eh+yDG5VI53m2q8tl65oCpPcN+9hh+GY1e5I96lvEKJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFgg6o7SPBlPsnlRdaeWf53ARmZhtbkFyyV026xpOOvKW6CiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFgg10TUIP9XB7/FGkua/B7JrzctmQa4j+U6Y1qdxtBKBgp0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQOqcjH6xVa/TjFtrcqXDWALnADfGH6ChXvuI2MiCxHpbE4NhfsRtkalw1mzeVwDtkKYfakndRsjNaEhgT12bUMI=</c2pa:manifest></metadata></svg>

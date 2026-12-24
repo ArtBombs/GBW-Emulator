@@ -1,0 +1,15 @@
+{
+  "name": "gbw-emulator",
+  "version": "0.19.0",
+  "description": "Four-shade game emulator that runs entirely on the watch (Zepp OS)",
+  "type": "module",
+  "private": true,
+  "license": "MIT",
+  "scripts": {
+    "gen": "node tools/gen-core.mjs",
+    "test": "node tools/test-core.mjs && node tools/test-zip.mjs && node tools/test-chip.mjs && node tools/test-app.mjs && node tools/test-app.mjs lingua=en",
+    "preview": "zeus preview"
+  },
+  "dependencies": { "@zeppos/zml": "0.0.43" },
+  "devDependencies": { "esbuild": "^0.28.2" }
+}
