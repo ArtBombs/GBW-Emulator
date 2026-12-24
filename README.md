@@ -1,4 +1,4 @@
-# GBW Emulator 0.19.0
+# GBW Emulator 0.20.0
 
 [Português](README.pt-BR.md)
 
@@ -8,6 +8,8 @@ or `.zip` on a page in the Zepp app, and from then on the watch does everything.
 ![A watch running Dr. Mario next to a black Game Boy and a blue Game Boy Advance](docs/photo.jpg)
 
 > I got my Game Boy at Christmas 1996. Thirty years later, at Christmas 2026, I am sharing this one, which fits on a wrist.
+>
+> This is an open project: try it on your watch, [send your results](https://github.com/ArtBombs/GBW-Emulator/issues) and help bring the classics to more wrists.
 >
 > Victor, [@ArtBombs](https://github.com/ArtBombs)
 
@@ -56,7 +58,7 @@ With it off, they never leave the watch. It also lets you send several games at 
 
 ## Controls and looks
 
-![The watch menu: games, settings and the end of the page](docs/menu.png)
+![The watch menu: games, settings, the end of the page and the About screen](docs/menu.png)
 
 The sides of the picture move left and right, the middle top and bottom are up and down, and the crown also moves sideways.
 In the watch menu, **Controls** chooses where the buttons go:
@@ -124,6 +126,7 @@ Comments and file names in the code are in Portuguese.
 | `setting/index.js` | phone page: add, remove and developer mode |
 | `app-side/index.js` | hands the games to the watch in 8 KB pieces |
 | `page/index.js` | watch menu and transfer |
+| `page/sobre.js` | the About screen, with the support QR code |
 | `page/game*.js` | the game screen: one page per group of games, each with its own core (`pageOf`, in `shared/jogos.js`, chooses) |
 | `utils/partida.js` | what all of them share: controls, measuring and the warning when memory runs out |
 | `shared/zip.js` | opens the `.zip` without browser features, which the phone page does not have |

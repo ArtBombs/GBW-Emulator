@@ -2,6 +2,8 @@
 import { texts } from './idioma.js'
 
 export const t = /*#__PURE__*/ texts({
+  sobre: ['Sobre', 'About'],
+  sobreTexto: ['Projeto aberto, gratuito e independente, com o objetivo de rodar retro games direto no relógio Amazfit ou Zepp OS.', 'A free, independent, open-source project made to run retro games right on your Amazfit or Zepp OS watch.'],
   procurando: ['Procurando o celular…', 'Looking for your phone…'],
   meusJogos: ['Meus Jogos', 'My Games'],
   meusAjustes: ['Meus Ajustes', 'My Settings'],

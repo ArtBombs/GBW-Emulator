@@ -4,7 +4,7 @@
     "appId": 1143269,
     "appName": "GBW Emulator",
     "appType": "app",
-    "version": { "code": 36, "name": "0.19.0" },
+    "version": { "code": 37, "name": "0.20.0" },
     "icon": "icon.png",
     "vender": "ArtBombs",
     "description": "Four-shade game emulator that runs entirely on your watch. Add your own .gb files in the Zepp app"
@@ -14,7 +14,7 @@
   "targets": {
     "gt": {
       "module": {
-        "page": { "pages": ["page/index", "page/game", "page/game-pk", "page/game-ml", "page/game-tt", "page/game-to"] },
+        "page": { "pages": ["page/index", "page/sobre", "page/game", "page/game-pk", "page/game-ml", "page/game-tt", "page/game-to"] },
         "app-side": { "path": "app-side/index" },
         "setting": { "path": "setting/index" }
       },

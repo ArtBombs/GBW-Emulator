@@ -64,7 +64,7 @@ const mods = {
   '@zos/utils': { px: (v) => (K === 1 ? v : Math.ceil(v * K - 1e-6)), log: logger, EventBus: class { m = {}; on(e, f) { (this.m[e] ||= []).push(f) } off(e, f) { this.m[e] = f ? (this.m[e] || []).filter((x) => x !== f) : [] } emit(e, ...a) { for (const f of [...(this.m[e] || [])]) f.apply(this, a) } } },
   '@zos/device': { getDeviceInfo: () => ({ width: WIDE, height: HIGH, deviceName: 'Simulado' }) },
   '@zos/display': { getBrightness: () => lamp.level, getAutoBrightness: () => lamp.auto, setAutoBrightness(o) { lamp.auto = o.autoBright }, setBrightness(o) { if (!lamp.auto) lamp.level = o.brightness; return 0 }, setPageBrightTime() { awake.add('brilho') }, resetPageBrightTime() { awake.delete('brilho') }, pauseDropWristScreenOff() { awake.add('pulso') }, resetDropWristScreenOff() { awake.delete('pulso') }, pausePalmScreenOff() { awake.add('palma') }, resetPalmScreenOff() { awake.delete('palma') }, setWakeUpRelaunch(o) { o.relaunch ? awake.add('voltar') : awake.delete('voltar') } },
-  '@zos/interaction': { onGesture() {}, offGesture() {}, onDigitalCrown(o) { crown = o.callback }, offDigitalCrown() { crown = null } },
+  '@zos/interaction': { GESTURE_LEFT: 3, GESTURE_RIGHT: 4, onGesture(o) { swipe = o.callback }, offGesture() { swipe = null }, onDigitalCrown(o) { crown = o.callback }, offDigitalCrown() { crown = null } },
   '@zos/app': { getPackageInfo: () => ({ appId: 1143269, name: 'GBW Emulator' }) , onMessage: (k, f) => { (bus[k] ||= []).push(f) }, offMessage: (k, f) => { bus[k] = (bus[k] || []).filter((x) => x !== f) }, postMessage: (k, v) => { for (const f of bus[k] || []) f(k, v) } },
   '@zos/page': { scrollTo() {}, setScrollLock(o) { locked = o.lock } }, '@zos/settings': { getLanguage: () => (EN ? 2 : 20) }, '@zos/i18n': { getText: (s) => s },
   '@zos/timer': { setTimeout, clearTimeout },
@@ -87,6 +87,7 @@ const mods = {
     readFileSync: ({ path }) => { const b = path === 'assets://sonda.png' ? readFileSync(root + 'tools/sondas/' + CHIP + '.tga') : path.startsWith('assets://') ? readFileSync(root + path.replace('assets://', 'assets/')) : files.get(path); return b.buffer.slice(b.byteOffset, b.byteOffset + b.byteLength) },
   },
 }
+let swipe = null
 const lamp = { level: 40, auto: true } // brilho do relógio, que o app precisa devolver
 const fds = [], bus = {}, awake = new Set() // o que o app mudou no apagar da tela e ainda não devolveu
 const R = (n) => { if (!(n in mods)) throw Error('módulo não simulado: ' + n); return mods[n] }
@@ -222,6 +223,15 @@ if (arg.pc) {
     check('as duas em Não: brilho e tempo de tela ficam como estavam', lamp.level === 40 && lamp.auto && [...awake].join() === 'voltar'); tap('Sair'); await sleep(100)
     for (const o of ['Brilho máximo', 'Tela sempre ativa']) tap(o + ': Não')
     await until(lit, 15000); await sleep(300)
+  }
+  { // tela Sobre: pelo botão e pelo gesto, com o QR grande
+    const pic = (n) => widgets.some((w) => w.p.src === 'e/sobre_' + n + '.png'), touch = () => widgets.filter((w) => w.type === 'BUTTON').pop().p.click_func()
+    tap('Sobre'); await sleep(60); check('Sobre abre com versão, texto e apoio no idioma', new RegExp('v' + JSON.parse(readFileSync(root + 'package.json')).version.replace(/\./g, '[.]')).test(label()) && /Projeto aberto/.test(label()) && pic('icone') && pic('logo') && pic('apoio_' + (EN ? 'en' : 'pt')) && pic('autor')); shot('7-sobre')
+    check('artes do Sobre no tamanho certo', !badArt().length, badArt().join('; '))
+    touch(); check('tocar no apoio abre o QR', pic('qr') && !pic('logo')); shot('8-qr'); touch(); check('tocar no QR fecha', pic('logo') && !pic('qr'))
+    touch(); swipe(4); check('deslizar com o QR aberto volta ao Sobre', pic('logo')); check('deslizar para outro lado não é nosso', swipe(3) === false)
+    swipe(4); await sleep(60); check('deslizar para a direita volta ao menu', !!page.home); swipe(3); await sleep(60); check('no menu, deslizar para a esquerda abre o Sobre', pic('logo')); swipe(4); await sleep(60)
+    await until(() => /Conectado ao celular/.test(label()), 15000)
   }
   // 3. jogar
   widgets.find((w) => w.type === 'BUTTON' && /Jogo de Teste/.test(w.p.text)).p.click_func()

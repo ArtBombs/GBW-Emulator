@@ -2,6 +2,7 @@
 // O jogo em si roda em page/game.js, sem a biblioteca de mensagens na memória.
 import { BasePage } from '@zeppos/zml/base-page'
 import { resetPageBrightTime, setPageBrightTime } from '@zos/display'
+import { GESTURE_LEFT, offGesture, onGesture } from '@zos/interaction'
 import { scrollTo, setScrollLock } from '@zos/page'
 import { replace } from '@zos/router'
 import { pick } from '../shared/idioma'
@@ -29,10 +30,12 @@ Page(
       safe(() => cleanFiles())
       brightBack() // se o relógio reiniciou no meio de uma partida
       safe(() => calm(this.messaging))
+      safe(() => onGesture({ callback: (g) => { if (g !== GESTURE_LEFT) return false; this.about(); return true } })) // deslizar para a esquerda abre o Sobre
       this.home()
       this.sync()
     },
-    onDestroy() { this.alive = false },
+    onDestroy() { this.alive = false; safe(() => offGesture()) },
+    about() { this.go('page/sobre') },
 
     home() {
       safe(() => scrollTo({ y: 0 }))
@@ -45,17 +48,18 @@ Page(
       const settings = [['tela', SIZES], ['estilo', STYLES], ['controle', CONTROLS], ['cores', TINTS], ['brilho', YESNO], ['ativa', YESNO]].map(([key, list]) => ({
         label: () => t(key, pick(list[now(key, list)].name)), next: () => writeKey(key, (now(key, list) + 1) % list.length),
       }))
-      this.menu = drawMenu('v' + VERSION + (dev ? ' DEV' : ''), this.said || t('procurando'), !!this.linked, games, settings)
+      this.menu = drawMenu('v' + VERSION + (dev ? ' DEV' : ''), this.said || t('procurando'), !!this.linked, games, settings, () => this.about())
     },
     say(s) { this.said = s; safe(() => this.menu.say(s)) },
     /** A luz do menu acende com o celular respondendo. */
     light(on) { this.linked = on; safe(() => this.menu.light(on)) },
-    open(id) {
+    open(id) { this.go(pageFor(find(id)), { id }) },
+    go(url, params) {
+      if (!this.alive) return
       if (this.busy) return this.say(t('espere'))
       this.alive = false
-      const url = pageFor(find(id))
       clearScreen() // solta as imagens do menu antes de o jogo pedir memória
-      replace({ url, params: JSON.stringify({ id }) })
+      replace({ url, params: JSON.stringify(params || {}) })
     },
 
     /**

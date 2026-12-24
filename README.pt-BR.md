@@ -1,4 +1,4 @@
-# GBW Emulator 0.19.0
+# GBW Emulator 0.20.0
 
 [English](README.md)
 
@@ -8,6 +8,8 @@ Emulador de Game Boy que roda **inteiro no relógio** Amazfit (Zepp OS). O celul
 ![Um relógio rodando Dr. Mario ao lado de um Game Boy preto e um Game Boy Advance azul](docs/photo.jpg)
 
 > Ganhei meu Game Boy no Natal de 1996. Trinta anos depois, no Natal de 2026, compartilho este, que cabe no pulso.
+>
+> É um projeto aberto: teste no seu relógio, [mande seus resultados](https://github.com/ArtBombs/GBW-Emulator/issues) e ajude a levar os clássicos a mais pulsos.
 >
 > Victor, [@ArtBombs](https://github.com/ArtBombs)
 
@@ -56,7 +58,7 @@ parte. Com ele desligado, não saem do relógio. Ele também libera o envio de v
 
 ## Controles e aparência
 
-![O menu do relógio: jogos, ajustes e o fim da página](docs/menu.png)
+![O menu do relógio: jogos, ajustes, o fim da página e a tela Sobre](docs/menu.png)
 
 Controles: os lados da imagem movem, o meio em cima e embaixo são as setas verticais, e a coroa
 também move para os lados. No menu do relógio, **Controle** escolhe onde ficam os botões:
@@ -123,6 +125,7 @@ ao cabo serial como o aparelho sem cabo, o que alguns jogos esperam antes de com
 | `setting/index.js` | página no celular: adicionar, remover e modo desenvolvedor |
 | `app-side/index.js` | entrega os jogos ao relógio em pedaços de 8 KB |
 | `page/index.js` | menu do relógio e recebimento |
+| `page/sobre.js` | a tela Sobre, com o QR de apoio |
 | `page/game*.js` | a partida: uma página por grupo de jogos, cada uma com o núcleo dela (`pageOf`, em `shared/jogos.js`, escolhe) |
 | `utils/partida.js` | o que todas elas fazem: controles, medição e aviso quando falta memória |
 | `shared/cores.js` | a paleta de cada jogo; tabelas do projeto [SameBoy](https://github.com/LIJI32/SameBoy), licença Expat (ver `LICENSE-THIRD-PARTY.md`) |

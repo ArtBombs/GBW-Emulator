@@ -18,9 +18,10 @@ const title = (icon, x, y, w, h, str, cx) => { image(icon, x + MID, y, w, h); te
 
 /**
  * games: [{ name, tap }]. settings: [{ label(), next() }], as duas primeiras dividem uma linha.
+ * about: abre a tela Sobre, no fim dos ajustes.
  * Devolve say(texto) e light(aceso), que mexem no aviso e na luz sem redesenhar o menu.
  */
-export function drawMenu(version, said, lit, games, settings) {
+export function drawMenu(version, said, lit, games, settings, about) {
   clearScreen()
   text(140, 5, 200, 24, 14, PINE, version)
   rect(0, 31, SQUARE ? 390 : 480, 71, PINE)
@@ -37,7 +38,7 @@ export function drawMenu(version, said, lit, games, settings) {
   text(90, y + 3, 300, 62, 20, GOLD, t('dica'), { wrap: true })
 
   y = 375 + games.length * GAME
-  frame(2, P.x2, y, P.w2, P.foot, 1, 370)
+  frame(2, P.x2, y, P.w2, P.foot, 1, 436)
   title('menu_engrenagem', 126, y + 24, 38, 39, t('meusAjustes'), 264)
   settings.forEach((s, i) => {
     const row = i < 2 ? 0 : i - 1, at = [i === 1 ? 246 : 70, y + 84 + row * 66, i < 2 ? 164 : 340, 56]
@@ -45,6 +46,7 @@ export function drawMenu(version, said, lit, games, settings) {
     const put = () => { w = button(...at, s.label(), false, () => { s.next(); remove(w); put() }, 20) } // só este botão muda: o menu fica onde está
     put()
   })
-  rect(0, y + 410 + P.foot + 44, 1, 1, C.bg) // folga no fim, para a base aparecer inteira no vidro redondo
+  button(70, y + 84 + 5 * 66, 340, 56, t('sobre'), false, about, 20)
+  rect(0, y + 476 + P.foot + 44, 1, 1, C.bg) // folga no fim, para a base aparecer inteira no vidro redondo
   return { say: (s) => note.setProperty(prop.TEXT, s), light }
 }

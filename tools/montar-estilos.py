@@ -69,11 +69,12 @@ for name, turn in (('baixo', 0), ('dir', 90), ('cima', 180), ('esq', 270)): save
 logo = Image.open(os.path.join(SRC, 'Ativo 62.png')).convert('RGBA')
 logo = logo.crop(logo.getchannel('A').getbbox()).resize((248, 248), Image.LANCZOS)
 logo.save(os.path.join(OUT, '..', 'icon.png'), optimize=True)
+# As imagens sobre_* (tela Sobre) não saem daqui: vieram prontas, do padrão dos outros apps do ArtBombs, e só são copiadas para o quadrado.
 # ── menu do relógio (Ativos 1 a 7) ──
 def panel(n, name, foot, square):
     """Moldura do painel em pedaços: topo de 40 linhas, um trecho de cada lado e a base. A altura total muda com a lista de jogos."""
     im = art(n, *Image.open(os.path.join(SRC, 'Ativo %d.png' % n)).size); W, H = im.size
-    side, top, base = 91 if n == 6 else 371, im.crop((0, 0, W, 40)), im.crop((0, H - foot, W, H))
+    side, top, base = 91 if n == 6 else 437, im.crop((0, 0, W, 40)), im.crop((0, H - foot, W, H))
     if square: # 374 de largura: no topo e na moldura dos jogos sai um pedaço do meio, que é só uma linha reta; os controles encolhem
         def cut(p):
             o = Image.new('RGBA', (374, p.height), (0, 0, 0, 0)); o.paste(p.crop((0, 0, 187, p.height)), (0, 0)); o.paste(p.crop((W - 187, 0, W, p.height)), (187, 0)); return o
@@ -94,8 +95,8 @@ menu(True)
 # As artes vieram em 391x451, meio ponto deslocadas: sai a coluna da esquerda e a linha (de cima ou de baixo) mais transparente
 frame(art(61, 391, 451).crop((1, 0, 391, 450)), 'console320', 34, 61, 320, 288)
 frame(art(60, 391, 451).crop((1, 1, 391, 451)), 'console360', 13, 63, 360, 324)
-SAME = ['exit', 'select', 'start', 'select_aro', 'start_aro', 'a_aro', 'b_aro'] + [k + c + '_justo' for k in 'ab' for c in ('_vermelho', '_branco')]
-for name in [n + e for n in SAME for e in ('', '_p')] + ['seta_' + d for d in ('cima', 'baixo', 'esq', 'dir')]: shutil.copy(os.path.join(ROUND, name + '.png'), OUT)
+SAME = ['sobre_' + n for n in ('icone', 'logo', 'apoio_pt', 'apoio_en', 'autor', 'qr')] + ['exit', 'select', 'start', 'select_aro', 'start_aro', 'a_aro', 'b_aro'] + [k + c + '_justo' for k in 'ab' for c in ('_vermelho', '_branco')]
+for name in [n + e for n in SAME for e in ('', '_p') if not (e and n.startswith('sobre_'))] + ['seta_' + d for d in ('cima', 'baixo', 'esq', 'dir')]: shutil.copy(os.path.join(ROUND, name + '.png'), OUT)
 # O B do controle Centralizado passa da borda esquerda. Botão em posição negativa é duvidoso no relógio, então a imagem já vem cortada
 for name, x in (('b_aro', 47), ('b_vermelho_justo', 14), ('b_branco_justo', 14)):
     for e in ('', '_p'):

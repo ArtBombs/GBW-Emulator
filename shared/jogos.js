@@ -1,7 +1,7 @@
 import { t } from './textos-celular.js'
 
 // Jogos que já vêm no app (todos livres) e as regras para aceitar um arquivo.
-export const VERSION = '0.19.0'
+export const VERSION = '0.20.0'
 export const PART = 8192 // o arquivo viaja em pedaços deste tamanho
 export const INCLUDED = [
   { id: 'adjustris', name: 'Adjustris', file: 'adjustris.bin' }, // Dave VanEe, CC0
