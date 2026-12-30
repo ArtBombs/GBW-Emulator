@@ -5,6 +5,8 @@
 A Game Boy emulator that runs **entirely on an Amazfit watch** (Zepp OS). The phone only delivers the files: you add your own `.gb`
 or `.zip` on a page in the Zepp app, and from then on the watch does everything. In English and Portuguese.
 
+**[Get the QR code for your watch](https://github.com/ArtBombs/GBW-Emulator/releases)** and follow the three steps in [Install](#install). No computer needed.
+
 ![A watch running Dr. Mario next to a black Game Boy and a blue Game Boy Advance](docs/photo.jpg)
 
 > I got my Game Boy at Christmas 1996. Thirty years later, at Christmas 2026, I am sharing this one, which fits on a wrist.
@@ -33,6 +35,16 @@ game is included.
 Animated mockups by [@ArtBombs](https://github.com/ArtBombs). The number is the speed measured on an Amazfit Balance on December 22 and
 23, 2026, with earlier versions of the app; 100% is the speed of the original console. These games belong to their owners and do not
 come with the app: you need your own file.
+
+## Install
+
+1. In the Zepp app, turn on [developer mode](https://docs.zepp.com/docs/guides/tools/zepp-app/): Profile > Settings > About, then tap
+   the Zepp icon seven times.
+2. Open the [release page](https://github.com/ArtBombs/GBW-Emulator/releases) on another screen and find the QR code for your watch.
+3. Scan it with the scan button in developer mode.
+
+Each QR code works only on the watches written under it. The app needs Zepp OS 3 or newer. So far it has been tested only on the
+Amazfit Balance: if you try another one, please [tell us how it went](https://github.com/ArtBombs/GBW-Emulator/issues).
 
 ## Use it
 
@@ -84,9 +96,9 @@ Two more settings apply only while you play, and both start on:
 
 Both use more battery.
 
-## Install and distribute
+## Build it yourself
 
-You need [Node.js](https://nodejs.org), Zepp's [Zeus CLI](https://docs.zepp.com/docs/v2/guides/tools/cli/) and
+To change the code or make your own package, you need [Node.js](https://nodejs.org), Zepp's [Zeus CLI](https://docs.zepp.com/docs/v2/guides/tools/cli/) and
 [developer mode](https://docs.zepp.com/docs/guides/tools/zepp-app/) turned on in the Zepp app, which gives you the button that scans
 the QR code. In this folder:
 
@@ -94,11 +106,14 @@ the QR code. In this folder:
 npm install
 zeus preview                     installs on your watch through a QR code (sends the package to Zepp)
 zeus build                       creates the .zab package in dist
-node tools/extrair-zpk.mjs       takes the .zpk out of it, to host and make your own QR code
+node tools/extrair-zpk.mjs       takes the .zpk out of it, ready to host and make your own QR code
 ```
 
 `zeus preview` packs only the watch you pick. `zeus build` makes one `.zpk` for each chip and screen, and the last command names them,
 for example `NXP-480x480` (Balance). A watch installs only its own, so each `.zpk` needs its own QR code.
+
+The Zepp app only installs test packages by QR code, and `zeus build` makes store packages. `tools/extrair-zpk.mjs` converts them: it
+changes the mode from `production` to `preview`. To send the app to the Zepp store, use the `.zab`.
 
 Host only the app's `.zpk`. **Never host or include commercial games.**
 

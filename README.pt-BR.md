@@ -5,6 +5,8 @@
 Emulador de Game Boy que roda **inteiro no relógio** Amazfit (Zepp OS). O celular só entrega os arquivos: você adiciona os seus
 `.gb` ou `.zip` por uma página no app Zepp e, daí em diante, o relógio faz tudo. Em português e inglês.
 
+**[Pegue o QR do seu relógio](https://github.com/ArtBombs/GBW-Emulator/releases)** e siga os três passos de [Instalar](#instalar). Não precisa de computador.
+
 ![Um relógio rodando Dr. Mario ao lado de um Game Boy preto e um Game Boy Advance azul](docs/photo.jpg)
 
 > Ganhei meu Game Boy no Natal de 1996. Trinta anos depois, no Natal de 2026, compartilho este, que cabe no pulso.
@@ -33,6 +35,16 @@ comercial acompanha o app.
 Montagens animadas de [@ArtBombs](https://github.com/ArtBombs). O número é a velocidade medida no Amazfit Balance em 22 e 23/12/2026,
 com versões anteriores do app; 100% é a velocidade do aparelho original. Esses jogos pertencem aos seus donos e não vêm com o app: você
 precisa ter o seu arquivo.
+
+## Instalar
+
+1. No app Zepp, ligue o [modo desenvolvedor](https://docs.zepp.com/docs/guides/tools/zepp-app/): Perfil > Configurações > Sobre e toque
+   sete vezes no ícone do Zepp.
+2. Abra a [página da release](https://github.com/ArtBombs/GBW-Emulator/releases) em outra tela e ache o QR do seu relógio.
+3. Leia o QR com o botão de escanear do modo desenvolvedor.
+
+Cada QR só serve nos relógios escritos embaixo dele. O app precisa do Zepp OS 3 ou mais novo. Até agora foi testado só no Amazfit
+Balance: se você testar em outro, [conte como foi](https://github.com/ArtBombs/GBW-Emulator/issues).
 
 ## Usar
 
@@ -85,9 +97,9 @@ Mais dois ajustes valem só durante a partida, e os dois começam ligados:
 
 Os dois gastam mais bateria.
 
-## Instalar e distribuir
+## Montar o pacote
 
-Você precisa do [Node.js](https://nodejs.org), do [Zeus CLI](https://docs.zepp.com/docs/v2/guides/tools/cli/) da Zepp e do
+Para mexer no código ou gerar o seu pacote, você precisa do [Node.js](https://nodejs.org), do [Zeus CLI](https://docs.zepp.com/docs/v2/guides/tools/cli/) da Zepp e do
 [modo desenvolvedor](https://docs.zepp.com/docs/guides/tools/zepp-app/) ligado no app Zepp, que dá acesso ao botão que lê o QR.
 Dentro desta pasta:
 
@@ -95,11 +107,14 @@ Dentro desta pasta:
 npm install
 zeus preview                     instala no seu relógio por QR (envia o pacote à Zepp)
 zeus build                       gera o pacote .zab em dist
-node tools/extrair-zpk.mjs       tira de lá o .zpk, para hospedar e gerar o seu QR
+node tools/extrair-zpk.mjs       tira de lá o .zpk, pronto para hospedar e gerar o seu QR
 ```
 
 O `zeus preview` empacota só o relógio escolhido. O `zeus build` faz um `.zpk` para cada par de chip e tela, e o último comando dá nome
 a eles, por exemplo `NXP-480x480` (Balance). Cada relógio só instala o dele, então cada `.zpk` precisa do próprio QR.
+
+O app Zepp só instala por QR os pacotes de teste, e o `zeus build` gera pacotes de loja. O `tools/extrair-zpk.mjs` converte: troca o
+modo de `production` para `preview`. Para enviar o app à loja da Zepp, use o `.zab`.
 
 Hospede só o `.zpk` do app. **Nunca hospede nem inclua jogos comerciais.**
 
