@@ -44,7 +44,7 @@ precisa ter o seu arquivo.
 3. Leia o QR com o botão de escanear do modo desenvolvedor.
 
 Cada QR só serve nos relógios escritos embaixo dele. O app precisa do Zepp OS 3 ou mais novo. Até agora foi testado só no Amazfit
-Balance: se você testar em outro, [conte como foi](https://github.com/ArtBombs/GBW-Emulator/issues).
+Balance: se você testar em outro, [conte como foi](CONTRIBUTING.pt-BR.md).
 
 ## Usar
 
@@ -132,6 +132,18 @@ Pouca ação na tela não quer dizer pouco trabalho: o jogo pode estar tocando m
 linha por linha ou só esperando a tela. Esperar também custa, se o emulador não perceber. O
 núcleo ensaia uma volta de cada laço curto: se nada muda, pula direto para o próximo evento. E responde
 ao cabo serial como o aparelho sem cabo, o que alguns jogos esperam antes de começar.
+
+## Roadmap
+
+Primeiro vem o que os relógios de hoje já conseguem fazer. O resto depende de relógios mais rápidos e de quem entrar no projeto, por
+isso não há datas.
+
+1. **Agora: mais relógios, clássicos mais rápidos.** Testar o app além do Balance e acelerar mais jogos.
+2. **Depois: Game Boy Color.** Os jogos feitos só para o modelo colorido são recusados hoje. Eles pedem mais memória e um processador que
+   chega ao dobro da velocidade, e o Balance ainda roda Pokémon Yellow a 49%.
+3. **Um dia: Game Boy Advance.** É outra máquina, com processador de 32 bits: exige um núcleo novo e um relógio muito mais rápido.
+
+Quer ajudar? Veja [como contribuir](CONTRIBUTING.pt-BR.md). Não precisa saber programar.
 
 ## Como funciona
 

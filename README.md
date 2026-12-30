@@ -44,7 +44,7 @@ come with the app: you need your own file.
 3. Scan it with the scan button in developer mode.
 
 Each QR code works only on the watches written under it. The app needs Zepp OS 3 or newer. So far it has been tested only on the
-Amazfit Balance: if you try another one, please [tell us how it went](https://github.com/ArtBombs/GBW-Emulator/issues).
+Amazfit Balance: if you try another one, please [tell us how it went](CONTRIBUTING.md).
 
 ## Use it
 
@@ -131,6 +131,17 @@ A quiet screen does not mean little work: the game may be playing music, changin
 the screen. Waiting also costs time if the emulator does not notice it. The core rehearses one lap of every short loop: if nothing
 changes, it skips straight to the next event. It also answers the serial cable like a console with no cable, which some games wait
 for before they start.
+
+## Roadmap
+
+First comes what today's watches can already do. The rest depends on faster watches and on who joins in, so there are no dates.
+
+1. **Now: more watches, faster classics.** Test the app beyond the Balance and speed up more games.
+2. **Later: Game Boy Color.** Games made only for the color model are refused today. They need more memory and a processor that runs at
+   up to twice the speed, and the Balance still plays Pokémon Yellow at 49%.
+3. **One day: Game Boy Advance.** It is a different machine, with a 32-bit processor: it takes a new core and a much faster watch.
+
+Want to help? See [how to contribute](CONTRIBUTING.md). You do not need to know how to program.
 
 ## How it works
 
