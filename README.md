@@ -208,5 +208,5 @@ The original artwork is in a `PNG` folder next to this one, outside git.
 - **Adjustris**, by Dave VanEe (tbsp), 2005: public domain, code under CC0 1.0. https://github.com/tbsp/Adjustris
 - **Dunas**: a demo made for this project.
 - **SameBoy**, by Lior Halphon: the color palettes, Expat license.
-- Idea, design, artwork and testing on the watch: Victor, [@ArtBombs](https://github.com/ArtBombs). Code written with Claude, by Anthropic.
+- Concept, direction, design, art, testing on the watch, and refinement: Victor, [@ArtBombs](https://github.com/ArtBombs). Code written with Claude, by Anthropic.
 - This project's code: MIT license (see `LICENSE`).
