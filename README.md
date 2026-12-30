@@ -96,26 +96,6 @@ Two more settings apply only while you play, and both start on:
 
 Both use more battery.
 
-## Build it yourself
-
-To change the code or make your own package, you need [Node.js](https://nodejs.org), Zepp's [Zeus CLI](https://docs.zepp.com/docs/v2/guides/tools/cli/) and
-[developer mode](https://docs.zepp.com/docs/guides/tools/zepp-app/) turned on in the Zepp app, which gives you the button that scans
-the QR code. In this folder:
-
-```
-npm install
-zeus preview                     installs on your watch through a QR code (sends the package to Zepp)
-zeus build                       creates the .zab package in dist
-node tools/extrair-zpk.mjs       takes the .zpk out of it, ready to host and make your own QR code
-```
-
-`zeus preview` packs only the watch you pick. `zeus build` makes one `.zpk` for each chip and screen, and the last command names them,
-for example `NXP-480x480` (Balance). A watch installs only its own, so each `.zpk` needs its own QR code.
-
-The Zepp app only installs test packages by QR code, and `zeus build` makes store packages. `tools/extrair-zpk.mjs` converts them: it
-changes the mode from `production` to `preview`. To send the app to the Zepp store, use the `.zab`.
-
-Host only the app's `.zpk`. **Never host or include commercial games.**
 
 ## What to expect
 
