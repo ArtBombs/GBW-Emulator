@@ -103,7 +103,7 @@ Both use more battery.
 for the square ones (390x450 like the Bip 6, and 320x380) with Zepp OS 3 or newer, whatever the chip (NXP, ZPS, ZPS002/MHS, Dialog).
 Image format and layout were checked in simulation; speed and free memory on those watches are unknown. In developer mode, the measurement shows the chip.
 
-Measured on the Balance on December 22 and 23, 2026: a classic 32 KB block game at 99%, Adjustris at 97%. Games with their own
+Measured on the Balance: a classic 32 KB block game at 99%, Adjustris at 97%. Games with their own
 shortcuts (see `tools/atalhos*.mjs`) ran at 38% to 69%, and action and fighting games without them at 9% to 39%. Block and puzzle
 games are the strong point; games that keep the console's processor busy all the time do not reach full speed.
 
