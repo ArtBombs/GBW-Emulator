@@ -32,7 +32,7 @@ comercial acompanha o app.
 | ![Super Mario Land 2](docs/super-mario-land-2.gif) | ![Pokémon Yellow](docs/pokemon-yellow.gif) |
 | Super Mario Land 2: **52% a 69%** | Pokémon Yellow: **49%** |
 
-Montagens animadas de [@ArtBombs](https://github.com/ArtBombs). O número é a velocidade medida no Amazfit Balance em 22 e 23/12/2026,
+Montagens animadas de [@ArtBombs](https://github.com/ArtBombs). O número é a velocidade medida no Amazfit Balance 23/12/2026,
 com versões anteriores do app; 100% é a velocidade do aparelho original. Esses jogos pertencem aos seus donos e não vêm com o app: você
 precisa ter o seu arquivo.
 
@@ -96,27 +96,6 @@ Mais dois ajustes valem só durante a partida, e os dois começam ligados:
 - **Tela sempre ativa** mantém a tela acesa mesmo com o braço abaixado. Em **Não**, ela apaga como de costume no seu relógio.
 
 Os dois gastam mais bateria.
-
-## Montar o pacote
-
-Para mexer no código ou gerar o seu pacote, você precisa do [Node.js](https://nodejs.org), do [Zeus CLI](https://docs.zepp.com/docs/v2/guides/tools/cli/) da Zepp e do
-[modo desenvolvedor](https://docs.zepp.com/docs/guides/tools/zepp-app/) ligado no app Zepp, que dá acesso ao botão que lê o QR.
-Dentro desta pasta:
-
-```
-npm install
-zeus preview                     instala no seu relógio por QR (envia o pacote à Zepp)
-zeus build                       gera o pacote .zab em dist
-node tools/extrair-zpk.mjs       tira de lá o .zpk, pronto para hospedar e gerar o seu QR
-```
-
-O `zeus preview` empacota só o relógio escolhido. O `zeus build` faz um `.zpk` para cada par de chip e tela, e o último comando dá nome
-a eles, por exemplo `NXP-480x480` (Balance). Cada relógio só instala o dele, então cada `.zpk` precisa do próprio QR.
-
-O app Zepp só instala por QR os pacotes de teste, e o `zeus build` gera pacotes de loja. O `tools/extrair-zpk.mjs` converte: troca o
-modo de `production` para `preview`. Para enviar o app à loja da Zepp, use o `.zab`.
-
-Hospede só o `.zpk` do app. **Nunca hospede nem inclua jogos comerciais.**
 
 ## O que esperar
 
@@ -232,5 +211,5 @@ As artes originais ficam em uma pasta `PNG`, ao lado desta, fora do git.
 - **Adjustris**, de Dave VanEe (tbsp), 2005: domínio público, código em CC0 1.0. https://github.com/tbsp/Adjustris
 - **Dunas**: demonstração feita para este projeto.
 - **SameBoy**, de Lior Halphon: as paletas de cores, licença Expat.
-- Ideia, design, artes e testes no relógio: Victor, [@ArtBombs](https://github.com/ArtBombs). Código escrito com o Claude, da Anthropic.
+- Conceito, direção, design, arte, testes em tempo real e refinamento: Victor, [@ArtBombs](https://github.com/ArtBombs). Código escrito com o Claude, da Anthropic.
 - Código deste projeto: licença MIT (ver `LICENSE`).
