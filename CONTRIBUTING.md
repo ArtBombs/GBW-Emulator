@@ -7,6 +7,11 @@ watch that is not the Amazfit Balance.
 
 ## Test on your watch
 
+**The quick way:** install [RetroBench](https://github.com/ArtBombs/GBW-Emulator/releases/tag/retrobench-v1.0.3). It tests the watch by itself in about 3 minutes and opens an issue with the report
+already filled in.
+
+**With your own games:**
+
 1. [Install the app](README.md#install) and turn on **Developer mode** on its phone page.
 2. Play the same game for at least a minute. Adjustris and Dunas come with the app, so everyone can compare them.
 3. Tap **EXIT** and wait on the watch menu, with the Zepp app open.

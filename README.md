@@ -5,7 +5,9 @@
 A Game Boy emulator that runs **entirely on an Amazfit watch** (Zepp OS). The phone only delivers the files: you add your own `.gb`
 or `.zip` on a page in the Zepp app, and from then on the watch does everything. In English and Portuguese.
 
-**[Get the QR code for your watch](https://github.com/ArtBombs/GBW-Emulator/releases)** and follow the three steps in [Install](#install). No computer needed.
+**[Get the QR code for your watch](https://github.com/ArtBombs/GBW-Emulator/releases/latest)** and follow the three steps in [Install](#install). No computer needed.
+
+**1,160 downloads on the official Zepp store by December 31, one day after its release on December 30, 2026, in 80 countries or regions.**
 
 ![A watch running Dr. Mario next to a black Game Boy and a blue Game Boy Advance](docs/photo.jpg)
 
@@ -28,23 +30,23 @@ game is included.
 | | |
 | :---: | :---: |
 | ![Tetris](docs/tetris.gif) | ![Dr. Mario](docs/dr-mario.gif) |
-| Tetris: **99%** | Dr. Mario: **85%** |
+| Tetris: **about 99%** | Dr. Mario: **about 75%** |
 | ![Super Mario Land 2](docs/super-mario-land-2.gif) | ![Pokémon Yellow](docs/pokemon-yellow.gif) |
-| Super Mario Land 2: **52% to 69%** | Pokémon Yellow: **49%** |
+| Super Mario Land 2: **about 60%** | Pokémon Yellow: **about 50%** |
 
-Animated mockups by [@ArtBombs](https://github.com/ArtBombs). The number is the speed measured on an Amazfit Balance on December 22 and
-23, 2026, with earlier versions of the app; 100% is the speed of the original console. These games belong to their owners and do not
+Animated mockups by [@ArtBombs](https://github.com/ArtBombs). The number is the average speed measured on an Amazfit
+Balance, rounded ([details](#speed-on-the-amazfit-balance)); 100% is the speed of the original console. These games belong to their owners and do not
 come with the app: you need your own file.
 
 ## Install
 
 1. In the Zepp app, turn on [developer mode](https://docs.zepp.com/docs/guides/tools/zepp-app/): Profile > Settings > About, then tap
    the Zepp icon seven times.
-2. Open the [release page](https://github.com/ArtBombs/GBW-Emulator/releases) on another screen and find the QR code for your watch.
+2. Open the [release page](https://github.com/ArtBombs/GBW-Emulator/releases/latest) on another screen and find the QR code for your watch.
 3. Scan it with the scan button in developer mode.
 
-Each QR code works only on the watches written under it. The app needs Zepp OS 3 or newer. So far it has been tested only on the
-Amazfit Balance: if you try another one, please [tell us how it went](CONTRIBUTING.md).
+Each QR code works only on the watches written under it. The app needs Zepp OS 3 or newer. See [which watches
+have been tested](#tested-watches). If you try another one, please [tell us how it went](CONTRIBUTING.md).
 
 ## Use it
 
@@ -99,13 +101,41 @@ Both use more battery.
 
 ## What to expect
 
-**Tested only on the Amazfit Balance** (NXP chip, 480x480). The package also builds for the other round watches (360 to 480) and
+### Tested watches
+
+| Watch | Status | Result |
+| --- | --- | --- |
+| Amazfit Balance | **Works** | More than 16 hours of play measured, see below. [Full benchmark](https://github.com/ArtBombs/GBW-Emulator/issues/4) |
+| Amazfit GTS 4 | Under investigation | 1 report: the watch freezes and restarts after opening a game. Not recommended for now |
+| Every other watch with Zepp OS 3 or newer | **Testers wanted** | [Test yours in 3 minutes](https://github.com/ArtBombs/GBW-Emulator/releases/tag/retrobench-v1.0.3) |
+
+**[RetroBench](https://github.com/ArtBombs/GBW-Emulator/releases/tag/retrobench-v1.0.3)** is a small app that tests your watch by itself and fills in the report for you.
+
+On a watch that has not been tested yet, either app may freeze and restart it. They do not touch the firmware, and you can uninstall them anytime.
+
+The package also builds for the other round watches (360 to 480) and
 for the square ones (390x450 like the Bip 6, and 320x380) with Zepp OS 3 or newer, whatever the chip (NXP, ZPS, ZPS002/MHS, Dialog).
 Image format and layout were checked in simulation; speed and free memory on those watches are unknown. In developer mode, the measurement shows the chip.
 
-Measured on the Balance: a classic 32 KB block game at 99%, Adjustris at 97%. Games with their own
-shortcuts (see `tools/atalhos*.mjs`) ran at 38% to 69%, and action and fighting games without them at 9% to 39%. Block and puzzle
-games are the strong point; games that keep the console's processor busy all the time do not reach full speed.
+### Speed on the Amazfit Balance
+
+Average speed in real play, rounded. 100% is the speed of the original console.
+
+| Game | Speed | How it feels | Time measured |
+| --- | --- | --- | --- |
+| Tetris | **about 99%** | like the original | 11 h 20 min |
+| Adjustris (comes with the app) | **about 97%** | like the original | 7 min |
+| Dr. Mario | **about 75%** | a little slower | 1 h 35 min |
+| Super Mario Land 2 | **about 60%** | slow motion, playable; changes a lot with the stage | 40 min |
+| Pokémon Red and Yellow | **about 50%** | half speed, playable | 17 min |
+| Tetris Blast and Tetris Plus | about 40% | slow | 2 h |
+| Mortal Kombat 3 | about 30% | too slow | 10 min |
+
+Measured from December 22 to 31, 2026, in versions 0.3.0 to 0.20.0. A game that became faster along the way counts only from then on.
+The real test time is longer: the phone keeps only the last 30 sessions.
+
+Some games have their own shortcuts (see `tools/atalhos*.mjs`).
+Block and puzzle games are the strong point; games that keep the console's processor busy all the time do not reach full speed.
 
 A quiet screen does not mean little work: the game may be playing music, changing the background line by line or just waiting for
 the screen. Waiting also costs time if the emulator does not notice it. The core rehearses one lap of every short loop: if nothing
@@ -118,7 +148,7 @@ First comes what today's watches can already do. The rest depends on faster watc
 
 1. **Now: more watches, faster classics.** Test the app beyond the Balance and speed up more games.
 2. **Later: Game Boy Color.** Games made only for the color model are refused today. They need more memory and a processor that runs at
-   up to twice the speed, and the Balance still plays Pokémon Yellow at 49%.
+   up to twice the speed, and the Balance still plays Pokémon Yellow at about 50%.
 3. **One day: Game Boy Advance.** It is a different machine, with a 32-bit processor: it takes a new core and a much faster watch.
 
 Want to help? See [how to contribute](CONTRIBUTING.md). You do not need to know how to program.
@@ -202,6 +232,7 @@ The original artwork is in a `PNG` folder next to this one, outside git.
 
 - No sound, no games made only for the color model, games up to 1 MB and `.zip` files up to 4 MB.
 - Line-by-line effects (waves) show up without the effect.
+- One touch at a time: games that need two buttons held together, such as run and jump, are hard to play even when the speed is fine.
 
 ## Credits
 

@@ -5,7 +5,9 @@
 Emulador de Game Boy que roda **inteiro no relógio** Amazfit (Zepp OS). O celular só entrega os arquivos: você adiciona os seus
 `.gb` ou `.zip` por uma página no app Zepp e, daí em diante, o relógio faz tudo. Em português e inglês.
 
-**[Pegue o QR do seu relógio](https://github.com/ArtBombs/GBW-Emulator/releases)** e siga os três passos de [Instalar](#instalar). Não precisa de computador.
+**[Pegue o QR do seu relógio](https://github.com/ArtBombs/GBW-Emulator/releases/latest)** e siga os três passos de [Instalar](#instalar). Não precisa de computador.
+
+**1.160 downloads na loja oficial da Zepp até 31/12, um dia depois do lançamento, em 30/12/2026, em 80 países ou regiões.**
 
 ![Um relógio rodando Dr. Mario ao lado de um Game Boy preto e um Game Boy Advance azul](docs/photo.jpg)
 
@@ -28,23 +30,23 @@ comercial acompanha o app.
 | | |
 | :---: | :---: |
 | ![Tetris](docs/tetris.gif) | ![Dr. Mario](docs/dr-mario.gif) |
-| Tetris: **99%** | Dr. Mario: **85%** |
+| Tetris: **cerca de 99%** | Dr. Mario: **cerca de 75%** |
 | ![Super Mario Land 2](docs/super-mario-land-2.gif) | ![Pokémon Yellow](docs/pokemon-yellow.gif) |
-| Super Mario Land 2: **52% a 69%** | Pokémon Yellow: **49%** |
+| Super Mario Land 2: **cerca de 60%** | Pokémon Yellow: **cerca de 50%** |
 
-Montagens animadas de [@ArtBombs](https://github.com/ArtBombs). O número é a velocidade medida no Amazfit Balance 23/12/2026,
-com versões anteriores do app; 100% é a velocidade do aparelho original. Esses jogos pertencem aos seus donos e não vêm com o app: você
+Montagens animadas de [@ArtBombs](https://github.com/ArtBombs). O número é a velocidade média medida no Amazfit Balance,
+arredondada ([detalhes](#velocidade-no-amazfit-balance)); 100% é a velocidade do aparelho original. Esses jogos pertencem aos seus donos e não vêm com o app: você
 precisa ter o seu arquivo.
 
 ## Instalar
 
 1. No app Zepp, ligue o [modo desenvolvedor](https://docs.zepp.com/docs/guides/tools/zepp-app/): Perfil > Configurações > Sobre e toque
    sete vezes no ícone do Zepp.
-2. Abra a [página da release](https://github.com/ArtBombs/GBW-Emulator/releases) em outra tela e ache o QR do seu relógio.
+2. Abra a [página da release](https://github.com/ArtBombs/GBW-Emulator/releases/latest) em outra tela e ache o QR do seu relógio.
 3. Leia o QR com o botão de escanear do modo desenvolvedor.
 
-Cada QR só serve nos relógios escritos embaixo dele. O app precisa do Zepp OS 3 ou mais novo. Até agora foi testado só no Amazfit
-Balance: se você testar em outro, [conte como foi](CONTRIBUTING.pt-BR.md).
+Cada QR só serve nos relógios escritos embaixo dele. O app precisa do Zepp OS 3 ou mais novo. Veja [quais relógios
+já foram testados](#relógios-testados). Se você testar em outro, [conte como foi](CONTRIBUTING.pt-BR.md).
 
 ## Usar
 
@@ -99,12 +101,41 @@ Os dois gastam mais bateria.
 
 ## O que esperar
 
-**Testado só no Amazfit Balance** (chip NXP, 480x480). O pacote também é gerado para os outros relógios redondos (de 360 a
+### Relógios testados
+
+| Relógio | Situação | Resultado |
+| --- | --- | --- |
+| Amazfit Balance | **Funciona** | Mais de 16 horas de jogo medidas, veja abaixo. [Teste completo](https://github.com/ArtBombs/GBW-Emulator/issues/4) |
+| Amazfit GTS 4 | Em investigação | 1 relato: o relógio trava e reinicia depois de abrir um jogo. Não recomendado por enquanto |
+| Todos os outros com Zepp OS 3 ou mais novo | **Procura-se testador** | [Teste o seu em 3 minutos](https://github.com/ArtBombs/GBW-Emulator/releases/tag/retrobench-v1.0.3) |
+
+O **[RetroBench](https://github.com/ArtBombs/GBW-Emulator/releases/tag/retrobench-v1.0.3)** é um app pequeno que testa o relógio sozinho e preenche o relato para você.
+
+Em um relógio ainda não testado, os dois apps podem travar e reiniciar o aparelho. Eles não mexem no firmware e podem ser desinstalados a qualquer momento.
+
+O pacote também é gerado para os outros relógios redondos (de 360 a
 480) e para os quadrados (390x450, como o Bip 6, e 320x380) com Zepp OS 3 ou mais novo, qualquer que seja o chip (NXP, ZPS,
 ZPS002/MHS, Dialog). Formato de imagem e layout foram conferidos em simulação; velocidade e memória livre nesses relógios são desconhecidas. No modo desenvolvedor, a medição mostra o chip.
 
-Medido no Balance em 22 e 23/12/2026: jogo de peças clássico de 32 KB a 99%, Adjustris a 97%. Os jogos com atalhos próprios (ver
-`tools/atalhos*.mjs`) ficaram entre 38% e 69%, e os de ação e luta sem atalhos, entre 9% e 39%. Peças e quebra-cabeça são o ponto forte;
+### Velocidade no Amazfit Balance
+
+Velocidade média em partidas de verdade, arredondada. 100% é a velocidade do console original.
+
+| Jogo | Velocidade | Como fica | Tempo medido |
+| --- | --- | --- | --- |
+| Tetris | **cerca de 99%** | como no original | 11 h 20 min |
+| Adjustris (vem com o app) | **cerca de 97%** | como no original | 7 min |
+| Dr. Mario | **cerca de 75%** | um pouco mais lento | 1 h 35 min |
+| Super Mario Land 2 | **cerca de 60%** | câmera lenta, dá para jogar; muda muito com a fase | 40 min |
+| Pokémon Red e Yellow | **cerca de 50%** | metade da velocidade, dá para jogar | 17 min |
+| Tetris Blast e Tetris Plus | cerca de 40% | lento | 2 h |
+| Mortal Kombat 3 | cerca de 30% | lento demais | 10 min |
+
+Medido de 22 a 31/12/2026, nas versões 0.3.0 a 0.20.0. Jogo que ficou mais rápido no caminho conta só a partir daí.
+O tempo real de teste é maior: o celular guarda só as 30 últimas partidas.
+
+Alguns jogos têm atalhos próprios (ver `tools/atalhos*.mjs`).
+Peças e quebra-cabeça são o ponto forte;
 quem ocupa o processador do console o tempo todo não chega à velocidade normal.
 
 Pouca ação na tela não quer dizer pouco trabalho: o jogo pode estar tocando música, trocando o cenário
@@ -119,7 +150,7 @@ isso não há datas.
 
 1. **Agora: mais relógios, clássicos mais rápidos.** Testar o app além do Balance e acelerar mais jogos.
 2. **Depois: Game Boy Color.** Os jogos feitos só para o modelo colorido são recusados hoje. Eles pedem mais memória e um processador que
-   chega ao dobro da velocidade, e o Balance ainda roda Pokémon Yellow a 49%.
+   chega ao dobro da velocidade, e o Balance ainda roda Pokémon Yellow a cerca de 50%.
 3. **Um dia: Game Boy Advance.** É outra máquina, com processador de 32 bits: exige um núcleo novo e um relógio muito mais rápido.
 
 Quer ajudar? Veja [como contribuir](CONTRIBUTING.pt-BR.md). Não precisa saber programar.
@@ -205,6 +236,7 @@ As artes originais ficam em uma pasta `PNG`, ao lado desta, fora do git.
 
 - Sem som, sem jogos exclusivos do modelo colorido, jogos de até 1 MB e `.zip` de até 4 MB.
 - Efeitos linha por linha (ondas) aparecem sem o efeito.
+- Um toque por vez: jogos que pedem dois botões segurados juntos, como correr e pular, ficam difíceis mesmo com boa velocidade.
 
 ## Créditos
 

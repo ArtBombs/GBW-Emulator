@@ -7,6 +7,11 @@ que não seja o Amazfit Balance.
 
 ## Testar no seu relógio
 
+**O jeito rápido:** instale o [RetroBench](https://github.com/ArtBombs/GBW-Emulator/releases/tag/retrobench-v1.0.3). Ele testa o relógio sozinho em uns 3 minutos e abre uma issue com o relato já
+preenchido.
+
+**Com os seus jogos:**
+
 1. [Instale o app](README.pt-BR.md#instalar) e ligue o **Modo desenvolvedor** na página dele no celular.
 2. Jogue o mesmo jogo por pelo menos um minuto. Adjustris e Dunas vêm com o app, então servem para todo mundo comparar.
 3. Toque em **EXIT** e espere no menu do relógio, com o app Zepp aberto.
