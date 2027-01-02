@@ -7,7 +7,7 @@ or `.zip` on a page in the Zepp app, and from then on the watch does everything.
 
 **[Get the QR code for your watch](https://github.com/ArtBombs/GBW-Emulator/releases/latest)** and follow the three steps in [Install](#install). No computer needed.
 
-**1,160 downloads on the official Zepp store by December 31, one day after its release on December 30, 2026, in 80 countries or regions.**
+**1160 downloads on the official Zepp store by December 31, one day after its release on December 30, 2026, in 80 countries or regions.**
 
 ![A watch running Dr. Mario next to a black Game Boy and a blue Game Boy Advance](docs/photo.jpg)
 
